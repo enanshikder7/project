@@ -1,0 +1,44 @@
+# depslib dependency file v1.0
+1795969622 source:d:\diu 4th semi\capstone project\main code\garage_modules\dashboard.c
+	<stdio.h>
+	<string.h>
+	"dashboard.h"
+	"user.h"
+	"job.h"
+	"utils.h"
+
+1795969622 d:\diu 4th semi\capstone project\main code\garage_modules\dashboard.h
+	"user.h"
+
+1795969622 d:\diu 4th semi\capstone project\main code\garage_modules\user.h
+
+1795969622 d:\diu 4th semi\capstone project\main code\garage_modules\job.h
+
+1795969622 d:\diu 4th semi\capstone project\main code\garage_modules\utils.h
+
+1795969622 source:d:\diu 4th semi\capstone project\main code\garage_modules\job.c
+	<stdio.h>
+	<string.h>
+	"job.h"
+	"utils.h"
+
+1795969622 source:d:\diu 4th semi\capstone project\main code\garage_modules\main.c
+	<stdio.h>
+	<string.h>
+	"user.h"
+	"job.h"
+	"utils.h"
+	"dashboard.h"
+
+1795969622 source:d:\diu 4th semi\capstone project\main code\garage_modules\user.c
+	<stdio.h>
+	<string.h>
+	"user.h"
+	"utils.h"
+
+1795969622 source:d:\diu 4th semi\capstone project\main code\garage_modules\utils.c
+	<stdio.h>
+	<string.h>
+	<conio.h>
+	"utils.h"
+
